@@ -1,0 +1,100 @@
+.container {
+  padding: 40px 20px;
+  overflow-y: auto;
+  height: 100%;
+}
+
+.title {
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+  color: #1D2226;
+  margin: 0;
+  margin-bottom: 25px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - 100px);
+}
+
+.inputGroup {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.inputGroup label {
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  background-color: #F7F8F9;
+  padding: 0 4px;
+  font-size: 13px;
+  color: #6C25FF;
+}
+
+.radioContainer {
+    margin-top: 10px;
+}
+
+.radioContainer p {
+    font-size: 14px;
+    color: #1D2226;
+    margin: 0 0 10px 0;
+}
+
+.radioOptions {
+    display: flex;
+    gap: 20px;
+}
+
+.radioOption {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.radioOption input[type="radio"] {
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 1px solid #919191;
+    position: relative;
+    cursor: pointer;
+}
+
+.radioOption input[type="radio"]:checked {
+    border: 1px solid #642AF5;
+}
+
+.radioOption input[type="radio"]:checked::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #6C25FF;
+}
+
+.radioOption label {
+    font-size: 14px;
+    color: #1D2226;
+}
+
+.submitButton {
+    width: 100%;
+    height: 46px;
+    background: #6C25FF 0% 0% no-repeat padding-box;
+    border-radius: 6px;
+    border: none;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: auto; /* Pushes the button to the bottom */
+}

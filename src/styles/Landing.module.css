@@ -1,0 +1,61 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px;
+}
+
+.content {
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.title {
+  width: 231px;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #1D2226;
+  margin: 0;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  width: 232px;
+  font-size: 18px;
+  line-height: 26px;
+  color: #1D2226;
+  opacity: 0.6;
+  margin: 0;
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.createAccountButton {
+  width: 100%;
+  height: 46px;
+  background: #6C25FF 0% 0% no-repeat padding-box;
+  border-radius: 6px;
+  border: none;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.loginButton {
+  width: 100%;
+  height: 46px;
+  background: #6C25FF4B 0% 0% no-repeat padding-box;
+  border-radius: 6px;
+  border: none;
+  color: #1D2226;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
